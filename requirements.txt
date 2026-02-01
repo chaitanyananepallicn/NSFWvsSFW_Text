@@ -1,0 +1,9 @@
+tensorflow>=2.10
+numpy
+pandas
+scikit-learn
+emoji
+ftfy
+fastapi
+uvicorn
+python-multipart
